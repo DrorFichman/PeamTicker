@@ -29,6 +29,6 @@ public class DivideCollaboration extends DividerBase {
 
     @Override
     boolean preferNewOption(int current, int another) {
-        return (another < current && another > 0) || (current == -1);
+        return another < current;
     }
 }
